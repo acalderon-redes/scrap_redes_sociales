@@ -1,0 +1,40 @@
+# Archivos de configuración sensibles
+.env
+
+# Archivos temporales de Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Archivos de Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cache de herramientas
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# Archivos de salida
+tweets_*.jsonl
+tweets_*.json
+*.csv
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

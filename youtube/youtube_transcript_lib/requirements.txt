@@ -1,0 +1,7 @@
+scrapetube
+google-api-python-client
+python-dotenv
+pandas
+yt-dlp
+youtube-transcript-api
+openai

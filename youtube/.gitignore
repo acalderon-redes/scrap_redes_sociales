@@ -1,0 +1,53 @@
+# Archivos de configuración sensibles
+.env
+cookies.txt
+
+# Archivos temporales
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Archivos de Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos temporales de la librería
+temp_*.vtt
+temp_*.vtt.part
+.scrape_metadata.json
+
+# Directorios de output (se crean al ejecutar)
+output/
+checkpoints/
+data/raw/
+data/
+
+# Archivos de salida del pipeline
+yt_scrap_*.csv
+videos_filtrados_con_transcripcion.csv
+output_topics.csv
+output_topics.jsonl
+
+# Cache de herramientas
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
